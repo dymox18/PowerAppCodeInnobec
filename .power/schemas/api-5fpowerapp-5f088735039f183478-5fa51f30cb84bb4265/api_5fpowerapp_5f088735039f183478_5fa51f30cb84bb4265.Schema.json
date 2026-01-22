@@ -1,0 +1,169 @@
+{
+  "name": "shared_api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+  "id": "/providers/Microsoft.PowerApps/apis/shared_api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+  "type": "Microsoft.PowerApps/apis",
+  "properties": {
+    "displayName": "api_powerApp",
+    "iconUri": "https://prodapiicons.cdn.powerappscdn.net/20260116t000000z57375a1d8cf1442497ae0561f7ccfbf2/customconnectoricon.png",
+    "iconBrandColor": "#007ee5",
+    "contact": {},
+    "license": {},
+    "apiEnvironment": "Shared",
+    "isCustomApi": true,
+    "blobUrisAreProxied": false,
+    "connectionParameters": {},
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "api_powerApp",
+        "description": "Nueva conexión para la api de Power App.",
+        "version": "1.0"
+      },
+      "host": "a6fc226b-2995-efdd-a580-8bed020786e1.09.custom.brazil.azure-apihub.net",
+      "basePath": "/apim/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+      "schemes": [
+        "https",
+        "http"
+      ],
+      "consumes": [],
+      "produces": [],
+      "paths": {
+        "/{connectionId}/powerapps/": {
+          "post": {
+            "responses": {
+              "100": {
+                "description": "default",
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "description": "message"
+                    }
+                  }
+                },
+                "headers": {
+                  "Content-Type": {
+                    "description": "Content-Type",
+                    "type": "string"
+                  }
+                }
+              },
+              "default": {
+                "description": "default",
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "description": "message"
+                    }
+                  }
+                }
+              }
+            },
+            "summary": "PostSaludo",
+            "description": "Envía un nombre a la API y recibe un mensaje de saludo.",
+            "operationId": "PostSaludo",
+            "parameters": [
+              {
+                "name": "connectionId",
+                "in": "path",
+                "required": true,
+                "x-ms-visibility": "internal",
+                "type": "string"
+              },
+              {
+                "name": "Content-Type",
+                "in": "header",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "name": "body",
+                "in": "body",
+                "required": false,
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "description": "name"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "definitions": {},
+      "parameters": {},
+      "responses": {},
+      "security": [],
+      "tags": [],
+      "securityDefinitions": {}
+    },
+    "runtimeUrls": [
+      "https://a6fc226b-2995-efdd-a580-8bed020786e1.09.custom.brazil.azure-apihub.net/apim/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+      "http://a6fc226b-2995-efdd-a580-8bed020786e1.09.custom.brazil.azure-apihub.net/apim/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265"
+    ],
+    "primaryRuntimeUrl": "https://a6fc226b-2995-efdd-a580-8bed020786e1.09.custom.brazil.azure-apihub.net/apim/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+    "doNotUseApiHubNetRuntimeUrl": "https://a6fc226b-2995-efdd-a580-8bed020786e1.09.custom.brazil.azure-apihub.net/apim/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+    "metadata": {
+      "source": "powerapps-user-defined",
+      "brandColor": "#007ee5",
+      "contact": {},
+      "license": {},
+      "publisherUrl": null,
+      "serviceUrl": null,
+      "documentationUrl": null,
+      "environmentName": "a6fc226b-2995-efdd-a580-8bed020786e1",
+      "xrmConnectorId": null,
+      "almMode": "Environment",
+      "parameters": {},
+      "useNewApimVersion": true,
+      "createdBy": "{\"id\":\"b894dcac-45ee-4449-8fb6-34f18726b085\",\"displayName\":\"Jordan Campos\",\"email\":\"jordan.campos@innobec.cl\",\"type\":\"User\",\"tenantId\":\"039b1e98-40f0-49e5-9b95-d393046fcb2e\",\"userPrincipalName\":\"jordan.campos@innobec.cl\"}",
+      "modifiedBy": "{\"id\":\"b894dcac-45ee-4449-8fb6-34f18726b085\",\"displayName\":\"Jordan Campos\",\"email\":\"jordan.campos@innobec.cl\",\"type\":\"User\",\"tenantId\":\"039b1e98-40f0-49e5-9b95-d393046fcb2e\",\"userPrincipalName\":\"jordan.campos@innobec.cl\"}",
+      "allowSharing": false,
+      "rateLimit": 0
+    },
+    "capabilities": [],
+    "description": "Nueva conexión para la api de Power App.",
+    "apiDefinitions": {
+      "originalSwaggerUrl": "https://brzl001sbrext.blob.core.windows.net/api-swagger-files/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265.json_original?skoid=9598a2c1-46aa-4514-bcbc-7a8d67827c0f&sktid=33e01921-4d64-4f8c-a055-5bdaffd5e33d&skt=2026-01-20T10%3A19%3A29Z&ske=2026-01-21T10%3A19%3A29Z&sks=b&skv=2025-01-05&sv=2025-01-05&spr=https&se=2026-01-20T18%3A57%3A27Z&sr=b&sp=r&sig=DaEJWdDJnVOum%2FHD4lLMu2rs2AQ%2F%2FjrYLRxNAHKjpa0%3D",
+      "modifiedSwaggerUrl": "https://brzl001sbrext.blob.core.windows.net/api-swagger-files/api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265.json?skoid=9598a2c1-46aa-4514-bcbc-7a8d67827c0f&sktid=33e01921-4d64-4f8c-a055-5bdaffd5e33d&skt=2026-01-20T10%3A19%3A29Z&ske=2026-01-21T10%3A19%3A29Z&sks=b&skv=2025-01-05&sv=2025-01-05&spr=https&se=2026-01-20T18%3A57%3A27Z&sr=b&sp=r&sig=O9Fvg%2BULj3v0mbmRcENKug0k2738iBMXVs%2BkRGbu%2BGo%3D"
+    },
+    "backendService": {
+      "serviceUrl": "https://api.innobec.cl/"
+    },
+    "createdBy": {
+      "id": "b894dcac-45ee-4449-8fb6-34f18726b085",
+      "displayName": "Jordan Campos",
+      "email": "jordan.campos@innobec.cl",
+      "type": "User",
+      "tenantId": "039b1e98-40f0-49e5-9b95-d393046fcb2e",
+      "userPrincipalName": "jordan.campos@innobec.cl"
+    },
+    "modifiedBy": {
+      "id": "b894dcac-45ee-4449-8fb6-34f18726b085",
+      "displayName": "Jordan Campos",
+      "email": "jordan.campos@innobec.cl",
+      "type": "User",
+      "tenantId": "039b1e98-40f0-49e5-9b95-d393046fcb2e",
+      "userPrincipalName": "jordan.campos@innobec.cl"
+    },
+    "createdTime": "2026-01-16T18:21:00.2315728Z",
+    "changedTime": "2026-01-16T20:01:17.2141218Z",
+    "environment": {
+      "id": "/providers/Microsoft.PowerApps/environments/a6fc226b-2995-efdd-a580-8bed020786e1",
+      "name": "a6fc226b-2995-efdd-a580-8bed020786e1"
+    },
+    "tier": "Standard",
+    "publisher": "Jordan Campos",
+    "almMode": "Environment",
+    "parameters": {},
+    "rateLimit": 0,
+    "apiVersion": "None"
+  }
+}

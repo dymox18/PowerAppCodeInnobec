@@ -1,0 +1,38 @@
+{
+  "appId": "e7e73415-e5fd-4359-84c7-02838cc038b2",
+  "appDisplayName": "App-Innobec",
+  "description": null,
+  "environmentId": "a6fc226b-2995-efdd-a580-8bed020786e1",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "region": "prod",
+  "connectionReferences": {
+    "c36d1d29-1442-4fd3-976b-a897df0a2702": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sql",
+      "displayName": "SQL Server",
+      "dataSources": [
+        "c36d1d29_1442_4fd3_976b_a897df0a2702_sp"
+      ],
+      "authenticationType": "sqlAuthentication",
+      "sharedConnectionId": "/providers/Microsoft.PowerApps/apis/shared_sql/connections/4b608957db164125a79c688e6274ccb5",
+      "dataSets": {
+        "10.5.0.4:1433,WebC2000T_SAP_DESA": {
+          "dataSources": {
+            "c36d1d29_1442_4fd3_976b_a897df0a2702_sp": {}
+          }
+        }
+      }
+    },
+    "api_5fpowerapp_5f088735039f183478_5fa51f30cb84bb4265": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_api-5fpowerapp-5f088735039f183478-5fa51f30cb84bb4265",
+      "displayName": "api_powerApp",
+      "dataSources": [
+        "api_5fpowerapp_5f088735039f183478_5fa51f30cb84bb4265"
+      ],
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {}
+}
