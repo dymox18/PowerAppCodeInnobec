@@ -1,0 +1,42 @@
+SELECT 
+        COD_CLI_FINAL,
+        NOMBRE_CLI_FINAL,
+        DIRECCION_CLI_FINAL,
+        TELEFONO_CLI_FINAL,
+        ACTIVO
+    FROM CLIENTES_FINAL
+    ORDER BY NOMBRE_CLI_FINAL;
+
+CREATE TABLE CLIENTES_FINAL (
+    COD_CLI_FINAL VARCHAR(20) PRIMARY KEY,
+    NOMBRE_CLI_FINAL VARCHAR(100) NOT NULL,
+    DIRECCION_CLI_FINAL VARCHAR(200),
+    TELEFONO_CLI_FINAL VARCHAR(20),
+    ACTIVO NUMBER(1)
+);
+
+INSERT INTO CLIENTES_FINAL (COD_CLI_FINAL, NOMBRE_CLI_FINAL, DIRECCION_CLI_FINAL, TELEFONO_CLI_FINAL, ACTIVO) VALUES
+('Alfonso Pérez', 'Av. Libertador 123', '+56911111111', 1),
+('Beatriz Soto', 'Calle Los Olivos 45', '+56922222222', 1),
+('Carlos Méndez', 'Pasaje El Sol 789', '+56933333333', 0),
+( 'Daniela Rivas', 'Condominio Alborada 12', '+56944444444', 1),
+( 'Eduardo Fuenzalida', 'Av. Matta 550', '+56955555555', 1),
+( 'Fernanda Tapia', 'Calle Nueva 234', '+56966666666', 1),
+( 'Gabriel Muñoz', 'Vicuña Mackenna 1010', '+56977777777', 0),
+( 'Héctor Valdés', 'Camino Central 56', '+56988888888', 1),
+( 'Irene Morales', 'Pasaje San Luis 90', '+56999999999', 1),
+( 'Jorge Iturra', 'Av. Pajaritos 2200', '+56910101010', 1),
+( 'Karla Espinoza', 'Gran Avenida 8800', '+56912121212', 1),
+( 'Luis Guzmán', 'Calle Los Leones 340', '+56913131313', 0),
+( 'Mónica Herrera', 'Pasaje Los Tréboles 11', '+56914141414', 1),
+( 'Nicolás Arancibia', 'Av. Providencia 405', '+56915151515', 1),
+( 'Olivia Salinas', 'Calle El Roble 67', '+56916161616', 1),
+( 'Patricio Lagos', 'Av. Apoquindo 4500', '+56917171717', 0),
+( 'Quintina Ruiz', 'Calle Larga 123', '+56918181818', 1),
+( 'Ricardo Peña', 'Pasaje La Luna 09', '+56919191919', 1),
+( 'Sandra Villagra', 'Av. Kennedy 9000', '+56920202020', 1),
+( 'Tomás Rojas', 'Calle Arturo Prat 56', '+56921212121', 1);
+
+
+
+git clone https://github.com/microsoft/PowerAppsCodeApps.git
